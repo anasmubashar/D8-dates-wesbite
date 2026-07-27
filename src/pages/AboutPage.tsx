@@ -221,12 +221,13 @@ export default function AboutPage() {
                 <img
                   src={ceoPhoto}
                   alt="Founder"
-                  className="w-20 h-20 rounded-full object-cover shadow-lg border-2 border-surface"
+                  className="w-28 h-28 flex-shrink-0 rounded-full object-cover shadow-lg border-2 border-surface"
                 />
                 <div>
-                  <h4 className="font-headline text-xl text-primary mb-1">Founder & CEO</h4>
+                  <h4 className="font-headline text-2xl text-primary mb-1">Usman Ashfaq</h4>
+                  <span className="text-[10px] font-semibold uppercase tracking-widest text-secondary mb-2 block">Founder & CEO</span>
                   <p className="text-sm text-on-surface-variant">
-                    With a background in food science and a deep passion for culinary heritage, our founder set out to bridge tradition and modernity through the humble date.
+                    With a background in business administration and a deep passion for culinary heritage, our founder set out to bridge tradition and modernity through the humble date.
                   </p>
                 </div>
               </div>
