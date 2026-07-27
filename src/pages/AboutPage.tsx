@@ -1,7 +1,5 @@
 import ceoPhoto from '../assets/ceo photo.jpeg';
 import teamPhoto from '../assets/team photo.jpeg';
-import organicDateSeeds from '../assets/Organic date seeds.jpeg';
-import dateSeedOil from '../assets/date seed oil.jpeg';
 import harvestedDatesImg from '../assets/harvested_dates.jpg';
 import d8Logo from '../assets/d8 logo.jpeg';
 import palmGroveImg from '../assets/palm_grove.jpg';

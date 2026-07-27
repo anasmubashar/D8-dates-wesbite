@@ -6,7 +6,6 @@ import dateSeed from '../assets/date seed.jpeg';
 import dateSeedSoap from '../assets/date seed soap.jpeg';
 import dateSeedOil from '../assets/date seed oil.jpeg';
 import d8ElixirScrub from '../assets/d8 elixir scrub.jpeg';
-import dateSugar from '../assets/date sugar.jpeg';
 import dateSugar190gm from '../assets/date sugar 190gm.jpeg';
 import dateSyrup from '../assets/date syrup.jpeg';
 import chocoD8 from '../assets/choco d8 450g.jpeg';

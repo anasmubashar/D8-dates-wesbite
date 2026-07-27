@@ -5,7 +5,6 @@ import { useCart } from '../context/CartContext';
 import dateSugar190gm from '../assets/date sugar 190gm.jpeg';
 import dateSyrup from '../assets/date syrup.jpeg';
 import ceoPhoto from '../assets/ceo photo.jpeg';
-import teamPhoto from '../assets/team photo.jpeg';
 import preparationImg from '../assets/preparation.png';
 
 const featuredProducts = products.filter((p) =>
